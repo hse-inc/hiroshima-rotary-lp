@@ -1,0 +1,79 @@
+:root {
+  
+  --color-ink: #141a3a;          
+  --color-main: #1a2350;         
+  --color-main-2: #1670ad;       
+  --color-accent: #1e91d1;       
+  --color-accent-2: #1a2350;     
+  --color-base: #ffffff;         
+  --color-pale: #e9ebf0;         
+  --color-silver: #b6b1b0;       
+  --color-silver-l: #eeedee;     
+  --color-navy-l: #253070;       
+  --color-navy-d: #0f1536;       
+  --color-ph: #c8ccd6;           
+  --color-glow: rgb(30 145 209 / 0.55);   
+  --color-line: #c9ced8;         
+  --color-on-dark: #ffffff;      
+  --color-on-dark-line: rgb(255 255 255 / 0.6);
+  --color-error: #c8312b;        
+  --color-shadow: rgb(13 26 51 / 0.18);
+
+  
+  --bg-dark: linear-gradient(165deg, var(--color-main) 0%, var(--color-navy-d) 100%);
+  --bg-accent: linear-gradient(90deg, var(--color-main-2) 0%, var(--color-accent-2) 100%);
+  --bg-silver: linear-gradient(172deg, var(--color-silver-l) 0%, var(--color-base) 22%, var(--color-silver) 48%, var(--color-silver-l) 63%, var(--color-base) 78%, var(--color-silver-l) 100%);
+
+  
+  --font-body: "Zen Kaku Gothic New", "Hiragino Sans", "Hiragino Kaku Gothic ProN", system-ui, sans-serif;
+  --font-head: "Zen Kaku Gothic New", "Hiragino Sans", "Hiragino Kaku Gothic ProN", system-ui, sans-serif;
+  --font-serif: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;   
+  --font-en: "Plus Jakarta Sans", "Zen Kaku Gothic New", sans-serif;
+  
+  --fs-min: 13px;
+  
+  --fs-base: clamp(var(--fs-min), min(2.26dvh, 3.85vw), 15px);
+  --fs-ui: max(var(--fs-min), 13px);   
+  --fs-input: 16px;                     
+  --fw-body: 500;                
+  --ls-body: 0.02em;
+  --lh-body: 1.9;
+  --lh-head: 1.55;
+
+  
+  --col: 480px;                  
+  --header-h: 56px;
+  --gutter: 22px;                
+  
+  --sp-1: 0.45em;                
+  --sp-p: calc(var(--sp-1) * 2); 
+  --sp-h: calc(var(--sp-1) * 3); 
+  --sp-g: calc(var(--sp-1) * 5); 
+  --sp-s: calc(var(--sp-1) * 8); 
+  --pad-y: 1.2em;                
+  
+  --box-py: var(--sp-1);                       
+  --box-px: max(16px, var(--sp-p));            
+  --box-py-l: var(--sp-p);                     
+  --box-px-l: max(16px, var(--sp-h));          
+  --gap-icon: clamp(16px, 1.3em, 24px);        
+  
+  --next-h: 0px;                 
+  --radius-pill: 999px;
+  --radius-s: 6px;
+  --shadow-soft: 0 0 10px 0 var(--color-shadow);
+  --shadow-column: 0 0 24px 0 var(--color-shadow);
+
+  --ang: 60deg;                  
+  --skew: -30deg;                
+  --fs-head: 1.5em;              
+  --ls-head: 0.12em;
+
+  
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --rise: 32px;                  
+  --dur-in: 600ms;
+  --dur-hover: 300ms;
+}
+
+@media (max-height: 600px) { :root { --pad-y: 0.7em; } }
