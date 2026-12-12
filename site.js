@@ -100,3 +100,39 @@
     set(document.querySelector('.page.is-active'));
   });
 })();
+
+/* 5. 英字のラベルを1字ずつ点滅させて出す（修正2 #1。参考の PRODUCTS の出方）。飾りの英字（page__label・aria-hidden）だけを1字ずつの span（.ch・--ci）に分ける。
+ *    空白は文字のまま残す（折り返し・字間を変えない）。日本語の文言には使わない（文言照合・改行の検査に触れない） */
+(() => {
+  const split = (root) => {
+    let k = 0;
+    const walk = (node) => [...node.childNodes].forEach((n) => {
+      if (n.nodeType === 1) { walk(n); return; }
+      if (n.nodeType !== 3 || !n.data.trim()) return;
+      const box = document.createElement('span');
+      [...n.data].forEach((c) => {
+        if (/\s/.test(c)) { box.appendChild(document.createTextNode(c)); return; }
+        const s = document.createElement('span'); s.className = 'ch'; s.style.setProperty('--ci', String(k++)); s.textContent = c; box.appendChild(s);
+      });
+      n.replaceWith(box);
+    });
+    walk(root);
+  };
+  document.querySelectorAll('.lbl.rv, .en-big.rv, .next-cue__en').forEach(split);
+})();
+
+/* 6. 募集要項のタブ（修正2 #7）：01 未経験OK／02 経験者歓迎。2職種の文言は DOM に残し、hidden で表示だけ切り替える（キー操作は横取りしない＝ページ送りに触らない） */
+(() => {
+  const list = document.querySelector('.req-tabs');
+  if (!list) return;
+  const tabs = [...list.querySelectorAll('[role="tab"]')];
+  const pick = (t) => {
+    tabs.forEach((x) => {
+      const on = x === t;
+      x.setAttribute('aria-selected', String(on)); 
+      const panel = document.getElementById(x.getAttribute('aria-controls'));
+      if (panel) panel.hidden = !on;
+    });
+  };
+  tabs.forEach((t) => t.addEventListener('click', () => pick(t)));
+})();

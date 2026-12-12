@@ -22,10 +22,10 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&family=Shippori+Mincho:wght@800&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="tokens.css?v=20261212210340">
-  <link rel="stylesheet" href="base.css?v=20261212210340">
-  <link rel="stylesheet" href="style.css?v=20261212210340">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tokens.css?v=20261212225312">
+  <link rel="stylesheet" href="base.css?v=20261212225312">
+  <link rel="stylesheet" href="style.css?v=20261212225312">
 </head>
 <body>
   <svg width="0" height="0" class="defs" aria-hidden="true">
@@ -63,7 +63,7 @@
 
                 <section class="page page--hero" id="top" data-tone="light" data-label="TOP" data-next="はじめに">
           <h1 class="vh">広島ロータリー輸送株式会社 大型ドライバー 採用サイト</h1>
-          <video class="hero__video" src="assets/hero.mp4?v=20261212210340" poster="assets/hero-poster.jpg?v=20261212210340" autoplay muted loop playsinline></video>
+          <video class="hero__video" src="assets/hero.mp4?v=20261212225312" poster="assets/hero-poster.jpg?v=20261212225312" autoplay muted loop playsinline></video>
           <p class="hero__swipe" aria-hidden="true"><span>SWIPE UP</span></p>
         </section>
 
@@ -99,7 +99,7 @@
           <div class="page__inner">
             <div class="head">
               <p class="page__label lbl rv" aria-hidden="true">Question</p>
-              <h2 class="hd rv" data-brk>大型ドライバーって、<wbr>荷物を運ぶ仕事ですよね？</h2>
+              <h2 class="hd hd--q rv" data-brk>大型ドライバーって、<wbr>荷物を運ぶ仕事ですよね？</h2>
             </div>
             <div class="txt">
               <p class="body"><span class="ln rv">もちろん、<wbr>それも<wbr>大切な役割です。</span><span class="ln rv">でも、<wbr>当社の<wbr>ドライバーには、<wbr>もうひとつ<wbr>大切な役割があります。</span></p>
@@ -171,7 +171,7 @@
           <div class="page__inner">
             <div class="head">
               <p class="page__label lbl rv" aria-hidden="true">Strength.01</p>
-              <h2 class="hd hd--serif rv" data-brk><span class="hd__no">強み１　</span><span class="ln" data-brk>帰れる。休める。<wbr>その先の働きやすさまで完備！</span></h2>
+              <h2 class="hd rv" data-brk><span class="ln" data-brk>帰れる。休める。<wbr>その先の働きやすさまで完備！</span></h2>
             </div>
             <div class="ring rv" data-bleed aria-hidden="true"><div class="ring__in"><span class="ring__ph ph" style="--img:url(assets/photo/truck-side.jpg)"></span><span class="ring__ph ph" style="--img:url(assets/photo/truck-front-r.jpg)"></span><span class="ring__ph ph" style="--img:url(assets/photo/forklift.jpg)"></span><span class="ring__ph ph" style="--img:url(assets/photo/truck-side-l.jpg)"></span><span class="ring__ph ph" style="--img:url(assets/photo/truck-close.jpg)"></span><span class="ring__ph ph" style="--img:url(assets/photo/training-1.jpg)"></span><span class="ring__ph ph" style="--img:url(assets/photo/truck-front.jpg)"></span><span class="ring__ph ph" style="--img:url(assets/photo/truck-side-l3.jpg)"></span></div></div>
             <ul class="tiles pf-stagger">
@@ -195,16 +195,24 @@
           <div class="page__inner">
             <div class="head">
               <p class="page__label lbl rv" aria-hidden="true">Strength.02</p>
-              <h2 class="hd hd--serif rv" data-brk><span class="hd__no">強み２　</span><span class="ln" data-brk>最初は助手席。<wbr>プロへの一歩はそこから。</span></h2>
+              <h2 class="hd rv" data-brk><span class="ln" data-brk>最初は助手席。<wbr>プロへの一歩はそこから。</span></h2>
             </div>
             <p class="body"><span class="ln rv">大型トラックの<wbr>運転が<wbr>初めてでも、</span><span class="ln rv">いきなり<wbr>一人で<wbr>仕事を<wbr>任せることはありません。</span></p>
             <div class="ride">
               <p class="ride__lead rv">まずは<wbr>先輩の<wbr>トラックに<wbr>同乗</p>
-              <ol class="steps pf-slide">
-                <li class="step" style="--c:0"><span class="page__label step__no" aria-hidden="true">01</span><span class="vh">・</span>運転の<wbr>コツ</li>
-                <li class="step" style="--c:1"><span class="page__label step__no" aria-hidden="true">02</span><span class="vh">・</span>配送ルート</li>
-                <li class="step" style="--c:2"><span class="page__label step__no" aria-hidden="true">03</span><span class="vh">・</span>荷物の<wbr>積み下ろし</li>
-              </ol>
+              <div class="route">
+                <svg class="route__map" viewBox="0 0 300 80" aria-hidden="true">
+                  <path class="route__road pf-line-draw" pathLength="1" d="M0 58 C 20 58, 30 40, 50 40 S 80 22, 100 22 S 130 40, 150 40 S 180 58, 200 58 S 230 40, 250 40 S 280 22, 300 22"/>
+                  <path class="route__lane" d="M0 58 C 20 58, 30 40, 50 40 S 80 22, 100 22 S 130 40, 150 40 S 180 58, 200 58 S 230 40, 250 40 S 280 22, 300 22"/>
+                  <circle class="route__dot" cx="50" cy="40" r="4"/><circle class="route__dot" cx="150" cy="40" r="4"/><circle class="route__dot route__dot--goal" cx="250" cy="40" r="4"/>
+                  <g class="route__truck"><rect x="-13" y="-8" width="17" height="9" rx="1"/><path class="route__cab" d="M5 -6 H10 L13 -2 V1 H5 Z"/><circle cx="-8" cy="2.5" r="2.2"/><circle cx="8" cy="2.5" r="2.2"/><animateMotion dur="7s" repeatCount="indefinite" rotate="auto" path="M0 58 C 20 58, 30 40, 50 40 S 80 22, 100 22 S 130 40, 150 40 S 180 58, 200 58 S 230 40, 250 40 S 280 22, 300 22"/></g>
+                </svg>
+                <ol class="steps pf-stagger">
+                  <li class="step" style="--c:0"><span class="page__label step__no" aria-hidden="true">01</span><span class="vh">・</span>運転の<wbr>コツ</li>
+                  <li class="step" style="--c:1"><span class="page__label step__no" aria-hidden="true">02</span><span class="vh">・</span>配送ルート</li>
+                  <li class="step" style="--c:2"><span class="page__label step__no" aria-hidden="true">03</span><span class="vh">・</span>荷物の<wbr>積み下ろし</li>
+                </ol>
+              </div>
               <p class="body rv">仕事の<wbr>流れを<wbr>少しずつ<wbr>覚えていきます。</p>
             </div>
             <p class="body"><span class="ln rv">さらに、<wbr>大型免許を<wbr>持っていない<wbr>方も</span><span class="ln rv">資格取得支援制度を<wbr>利用して<wbr>取得を<wbr>目指せます。</span></p>
@@ -219,7 +227,7 @@
           <div class="page__inner">
             <div class="head">
               <p class="page__label lbl rv" aria-hidden="true">Strength.03</p>
-              <h2 class="hd hd--serif rv" data-brk><span class="hd__no">強み３　</span><span class="ln" data-brk>運転技術だけじゃない。<wbr>安全意識も育てる。</span></h2>
+              <h2 class="hd rv" data-brk><span class="hd__no">強み３　</span><span class="ln" data-brk>運転技術だけじゃない。<wbr>安全意識も育てる。</span></h2>
             </div>
             <p class="body"><span class="ln rv">どれだけ<wbr>効率よく<wbr>運べても、<wbr>安全が<wbr>守られていなければ<wbr>意味がありません。</span><span class="ln rv">だからこそ、<wbr>法令を<wbr>遵守することはもちろん、<wbr>会社全体で<wbr>安全管理を<wbr>徹底しています。</span></p>
             <div class="train">
@@ -241,7 +249,7 @@
           <div class="page__inner">
             <div class="head">
               <p class="page__label lbl rv" aria-hidden="true">Strength.04</p>
-              <h2 class="hd hd--serif rv" data-brk><span class="hd__no">強み４　</span><span class="ln" data-brk>安全への姿勢は、<wbr>認証にも表れています。</span></h2>
+              <h2 class="hd rv" data-brk><span class="hd__no">強み４　</span><span class="ln" data-brk>安全への姿勢は、<wbr>認証にも表れています。</span></h2>
             </div>
             <ol class="years">
               <li class="year rv"><span class="vh">・</span><img class="year__badge" src="assets/photo/cert-g.jpg" alt="" aria-hidden="true" width="85" height="85"><span class="year__y"><span class="year__n">2008</span>年：</span><span class="year__t">トラック協会が<wbr>認定する<wbr>「安全性優良事業所<wbr><span class="sm">（Gマーク）</span>」を<wbr>取得</span></li>
@@ -260,7 +268,7 @@
           <div class="page__inner">
             <div class="head">
               <p class="page__label lbl rv" aria-hidden="true">Join Us</p>
-              <h2 class="hd hd--join rv">一緒に<wbr>働きませんか？</h2>
+              <h2 class="hd hd--join rv"><span class="hd__big">一緒</span>に<wbr><span class="hd__big">働き</span>ませんか？</h2>
             </div>
             <p class="body"><span class="ln rv">大型トラックを<wbr>運転することが<wbr>好きな<wbr>人はもちろん、</span><span class="ln rv">運転する<wbr>仕事に<wbr>挑戦してみたい<wbr>人も<wbr>大歓迎。</span></p>
             <p class="body"><span class="ln rv">私たちが<wbr>運ぶのは、<wbr>大手自動車メーカーの<wbr>クルマづくりに<wbr>欠かせない<wbr>部品です。</span><span class="ln rv">自分の<wbr>運転が<wbr>モノづくりを<wbr>支えている。<wbr>そんな<wbr>仕事に<wbr>面白さを<wbr>感じられる<wbr>方を<wbr>求めています。</span></p>
@@ -269,6 +277,9 @@
         </section>
 
         <section class="page pg-co" id="company" data-tone="dark" data-label="COMPANY">
+          <div class="deco deco--map" aria-hidden="true"></div>
+          <div class="deco deco--planes" aria-hidden="true"></div>
+          <div class="deco deco--dash deco--dash-r" aria-hidden="true"></div>
           <div class="deco deco--slash" aria-hidden="true"></div>
           <div class="deco deco--grid" aria-hidden="true"></div>
           <div class="deco deco--en" data-text="SINCE 1982" aria-hidden="true"></div>
@@ -278,7 +289,7 @@
               <p class="page__label lbl rv" aria-hidden="true">Company Profile</p>
               <h2 class="page__label hd rv" aria-hidden="true">会社概要</h2>
             </div>
-            <div class="co-card rv">
+            <div class="frame rv"><div class="co-card">
               <dl class="req">
                 <div class="req__row"><dt>会社名<span class="vh">：</span></dt><dd><span class="nb">広島ロータリー輸送</span><wbr><span class="nb">株式会社</span></dd></div>
                 <div class="req__row"><dt>代表取締役<span class="vh">：</span></dt><dd>小濵　隆次</dd></div>
@@ -287,7 +298,7 @@
                 <div class="req__row"><dt>設立<span class="vh">：</span></dt><dd><span class="nb">1982年</span>8月<span class="nb">2日</span></dd></div>
                 <div class="req__row"><dt>資本金<span class="vh">：</span></dt><dd><span class="nb">2,000万円</span></dd></div>
               </dl>
-            </div>
+            </div></div>
           </div>
         </section>
 
@@ -299,8 +310,12 @@
               <p class="page__label lbl" aria-hidden="true">Requirements</p>
               <h2 class="page__label hd" aria-hidden="true">募集要項</h2>
             </div>
-                        <div class="req-job req-job--1">
-              <p class="page__label req-job__h" aria-hidden="true"><span class="req-job__no">01</span>未経験OK</p>
+                        <div class="req-tabs" role="tablist" aria-label="募集職種">
+              <button class="req-tab page__label" type="button" role="tab" id="req-tab-1" aria-controls="req-job-1" aria-selected="true"><span class="req-tab__no">01</span>未経験OK</button>
+              <button class="req-tab page__label" type="button" role="tab" id="req-tab-2" aria-controls="req-job-2" aria-selected="false"><span class="req-tab__no">02</span>経験者歓迎</button>
+            </div>
+            <div class="frame">
+            <div class="req-job" id="req-job-1" role="tabpanel" aria-labelledby="req-tab-1">
               <dl class="req">
                 <div class="req__row"><dt>職種<span class="vh">：</span></dt><dd><span class="ln">大型ドライバー</span></dd></div>
                 <div class="req__row"><dt>仕事内容<span class="vh">：</span></dt><dd><span class="sq"><span class="vh">◾️</span>貨物自動車運送事業</span><span class="sq"><span class="vh">◾️</span>貨物利用運送事業</span></dd></div>
@@ -314,8 +329,7 @@
                 <div class="req__row"><dt>福利厚生<span class="vh">：</span></dt><dd><span class="sq">社会保険完備</span><span class="sq"><span class="vh">◾️</span>社会保険完備</span><span class="sq"><span class="vh">◾️</span>昇給あり<wbr><span class="sm">（年<span class="nb">1回</span>）</span></span><span class="sq"><span class="vh">◾️</span>賞与あり<wbr><span class="sm">（年<span class="nb">2回</span>）</span><wbr><span class="nb">※前年度実績：</span><wbr><span class="nb">2.5ヶ月</span>分</span><span class="sq"><span class="vh">◾️</span>通勤手当</span><span class="sq"><span class="vh">◾️</span>資格手当</span><span class="sq"><span class="vh">◾️</span>各種割引</span><span class="ind"><span class="sm">（車両補助、<wbr>医療補助、<wbr>教育支援、<wbr>家族支援、<wbr>住宅支援など）</span></span><span class="sq"><span class="vh">◾️</span>退職金制度</span><span class="ind">……例：<wbr>勤続<span class="nb">30年</span>で440～<span class="nb">630万円</span></span><span class="sq"><span class="vh">◾️</span>財形貯蓄制度</span><span class="sq"><span class="vh">◾️</span>無事故報奨金：<wbr><span class="nb">4万円</span>×<span class="nb">4回</span>／年</span><span class="ind">……安全運転を<wbr>実現している<wbr>方には、<wbr><span class="nb">しっかり還元！</span><wbr>無事故の<wbr>場合は<wbr>年間で<wbr>計<span class="nb">16万円</span>が<wbr>支給されます。<wbr>日々の<wbr>頑張りをきちんと<wbr>評価する<wbr>風土です。</span><span class="sq"><span class="vh">◾️</span>マツダ車購入補助金制度</span><span class="ind">……マイカー購入時に<wbr>マツダ車を<wbr>選ぶと、<wbr><span class="nb">補助があります。</span></span><span class="sq"><span class="vh">◾️</span>行事補助金制度</span><span class="ind">……チームごとなど<wbr>社員同士で<wbr>忘年会等の<wbr>集まりをする<wbr>際に、<wbr>会社から<span class="nb">1人</span>あたり<wbr><span class="nb">年間3000円</span>の<wbr>補助があります。<wbr>何年も<wbr>続いている<wbr>制度で、<wbr>みんな<wbr>一緒に<wbr>働く<wbr>メンバー・<wbr>グループなどで<wbr>活用中。<wbr>社員同士の<wbr>親交を<wbr>深めています！</span><span class="sq"><span class="vh">◾️</span>計画有給制度</span><span class="sq"><span class="vh">■</span>4月から<wbr>社内の<wbr>福利厚生の<wbr>充実として<wbr>カフェテリアプラン設立</span></dd></div>
               </dl>
             </div>
-            <div class="req-job req-job--2">
-              <p class="page__label req-job__h" aria-hidden="true"><span class="req-job__no">02</span>経験者歓迎</p>
+            <div class="req-job" id="req-job-2" role="tabpanel" aria-labelledby="req-tab-2" hidden>
               <dl class="req">
                 <div class="req__row"><dt>職種<span class="vh">：</span></dt><dd><span class="ln">大型ドライバー</span></dd></div>
                 <div class="req__row"><dt>仕事内容<span class="vh">：</span></dt><dd><span class="sq"><span class="vh">◾️</span>貨物自動車運送事業</span><span class="sq"><span class="vh">◾️</span>貨物利用運送事業</span></dd></div>
@@ -329,7 +343,7 @@
                 <div class="req__row"><dt>福利厚生<span class="vh">：</span></dt><dd><span class="sq">社会保険完備</span><span class="sq"><span class="vh">◾️</span>社会保険完備</span><span class="sq"><span class="vh">◾️</span>昇給あり<wbr><span class="sm">（年<span class="nb">1回</span>）</span></span><span class="sq"><span class="vh">◾️</span>賞与あり<wbr><span class="sm">（年<span class="nb">2回</span>）</span><wbr><span class="nb">※前年度実績：</span><wbr><span class="nb">2.5ヶ月</span>分</span><span class="sq"><span class="vh">◾️</span>通勤手当</span><span class="sq"><span class="vh">◾️</span>資格手当</span><span class="sq"><span class="vh">◾️</span>各種割引</span><span class="ind"><span class="sm">（車両補助、<wbr>医療補助、<wbr>教育支援、<wbr>家族支援、<wbr>住宅支援など）</span></span><span class="sq"><span class="vh">◾️</span>退職金制度</span><span class="ind">……例：<wbr>勤続<span class="nb">30年</span>で440～<span class="nb">630万円</span></span><span class="sq"><span class="vh">◾️</span>財形貯蓄制度</span><span class="sq"><span class="vh">◾️</span>無事故報奨金：<wbr><span class="nb">4万円</span>×<span class="nb">4回</span>／年</span><span class="ind">……安全運転を<wbr>実現している<wbr>方には、<wbr><span class="nb">しっかり還元！</span><wbr>無事故の<wbr>場合は<wbr>年間で<wbr>計<span class="nb">16万円</span>が<wbr>支給されます。<wbr>日々の<wbr>頑張りをきちんと<wbr>評価する<wbr>風土です。</span><span class="sq"><span class="vh">◾️</span>マツダ車購入補助金制度</span><span class="ind">……マイカー購入時に<wbr>マツダ車を<wbr>選ぶと、<wbr><span class="nb">補助があります。</span></span><span class="sq"><span class="vh">◾️</span>行事補助金制度</span><span class="ind">……チームごとなど<wbr>社員同士で<wbr>忘年会等の<wbr>集まりをする<wbr>際に、<wbr>会社から<span class="nb">1人</span>あたり<wbr><span class="nb">年間3000円</span>の<wbr>補助があります。<wbr>何年も<wbr>続いている<wbr>制度で、<wbr>みんな<wbr>一緒に<wbr>働く<wbr>メンバー・<wbr>グループなどで<wbr>活用中。<wbr>社員同士の<wbr>親交を<wbr>深めています！</span><span class="sq"><span class="vh">◾️</span>計画有給制度</span><span class="sq"><span class="vh">■</span>4月から<wbr>社内の<wbr>福利厚生の<wbr>充実として<wbr>カフェテリアプラン設立</span></dd></div>
               </dl>
             </div>
-
+            </div>
           </div>
           <span class="page__end" aria-hidden="true"></span>
         </section>
@@ -337,12 +351,15 @@
                 <section class="page page--long pg-req" id="entry" data-tone="light" data-label="ENTRY">
           <div class="deco deco--grid" aria-hidden="true"></div>
           <div class="deco deco--en" data-text="ENTRY" aria-hidden="true"></div>
+          <div class="deco deco--map" aria-hidden="true"></div>
           <div class="page__inner">
             <div class="head">
               <p class="page__label lbl" aria-hidden="true">Entry</p>
               <h2 class="page__label hd" aria-hidden="true">エントリー</h2>
             </div>
-                        <form class="form" action="#" method="post" data-static>
+                        <div class="frame">
+            <form class="form" action="#" method="post" data-static>
+              <div class="form-road" aria-hidden="true"><span class="form-road__en">START YOUR ROUTE</span><svg class="form-road__truck" viewBox="0 0 320 120"><use href="#truck"/></svg></div>
               <div class="field">
                 <label class="field__label" for="f-name">名前<wbr><span class="field__req">（必須）</span></label>
                 <input class="field__input" id="f-name" name="applicant-name" type="text" autocomplete="name" required>
@@ -375,6 +392,7 @@
               </div>
               <button class="form__submit page__label" type="submit">送信する</button>
             </form>
+            </div>
           </div>
           <span class="page__end" aria-hidden="true"></span>
         </section>
@@ -399,7 +417,7 @@
     </aside>
   </div>
 
-  <script src="swipe.js?v=20261212210340"></script>
-  <script src="site.js?v=20261212210340"></script>
+  <script src="swipe.js?v=20261212225312"></script>
+  <script src="site.js?v=20261212225312"></script>
 </body>
 </html>
