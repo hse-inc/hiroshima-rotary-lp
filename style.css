@@ -103,7 +103,6 @@
 .close { font-size: 1.08em; line-height: var(--lh-head); color: var(--color-main); }
 .close--band { justify-self: start; font-weight: 900; padding: var(--box-py) var(--box-px-l); background: var(--color-main); color: var(--color-on-dark); clip-path: polygon(0 0, 100% 0, calc(100% - 0.8em) 100%, 0 100%); }
 
-.hd__no { display: block; margin-bottom: var(--sp-1); font-size: max(0.62em, var(--fs-min)); letter-spacing: 0.2em; color: var(--color-on-dark-line); }
 .deco--num::before { content: attr(data-text); position: absolute; right: -6%; bottom: -8%; font-family: var(--font-en); font-weight: 700; font-size: 62dvh; line-height: 1; color: var(--color-navy-l); opacity: 0.55; }
 
 .ring { flex-shrink: 0; height: 23dvh; perspective: 800px; rotate: -10deg; }
@@ -120,7 +119,6 @@
 
 .pg-light { background: linear-gradient(170deg, var(--color-pale) 0%, var(--color-base) 60%, var(--color-silver-l) 100%); color: var(--color-ink); }
 .pg-light .hd, .pg-light .lbl { color: var(--color-main); }
-.pg-light .hd__no { color: var(--color-main-2); }
 .deco--tri::before, .deco--tri::after { content: ""; position: absolute; left: 0; top: 0; }
 .deco--tri::before { width: 24%; height: 10%; background: var(--color-main); clip-path: polygon(0 0, 100% 0, 0 100%); }
 .deco--tri::after { width: 13%; height: 17%; background: var(--color-accent); clip-path: polygon(0 0, 100% 0, 0 100%); opacity: 0.7; }
@@ -173,7 +171,6 @@
 .deco--pane::after { content: ""; position: absolute; left: 92%; top: 0; width: 4%; height: 100%; background: var(--color-accent); transform: skewX(var(--skew)); transform-origin: 0 100%; }
 .deco--join::before { content: attr(data-text); position: absolute; right: 2%; top: 50%; writing-mode: vertical-rl; translate: 0 -50%; font-family: var(--font-en); font-weight: 700; font-size: min(18vw, 8dvh); line-height: 1; letter-spacing: -0.04em; color: var(--color-navy-l); opacity: 0.6; }
 .hd--join { font-size: 1.75em; }
-.hd__big { font-size: 1.55em; line-height: 1; color: var(--color-on-dark); }
 .join-road { position: relative; flex-shrink: 0; height: 13dvh; margin-right: calc(var(--gutter) * -1); }
 .join-road::before { content: ""; position: absolute; left: 0; right: 0; bottom: 12%; height: 3px; background: repeating-linear-gradient(90deg, var(--color-on-dark) 0 16px, transparent 16px 30px); transform-origin: 0 50%; }
 .pg-join.is-active .join-road::before { animation: road 1.4s var(--ease-out) 300ms both; }
