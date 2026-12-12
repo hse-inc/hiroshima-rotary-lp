@@ -89,7 +89,7 @@
 .cards-wrap { display: grid; gap: var(--sp-p); margin-inline: calc(var(--gutter) * -1); }
 .cards { display: flex; gap: var(--sp-p); overflow-x: auto; scroll-snap-type: x mandatory; padding-inline: var(--gutter); scrollbar-width: none; }
 .cards::-webkit-scrollbar { display: none; }
-.card { flex: 0 0 64%; scroll-snap-align: start; display: grid; grid-template-rows: minmax(0, 1fr) auto; height: 21dvh; clip-path: polygon(9% 0, 100% 0, 91% 100%, 0 100%); opacity: 0.6; translate: calc(var(--shift, 0) * -1px) 0; transition: opacity 400ms ease, translate 900ms var(--ease-out); }
+.card { flex: 0 0 64%; scroll-snap-align: start; display: grid; grid-template-rows: minmax(0, 1fr) auto; height: 21dvh; clip-path: polygon(9% 0, 100% 0, 91% 100%, 0 100%); opacity: 0.6; translate: calc(var(--shift, 0) * -1px) 0; transition: opacity 300ms ease, translate 600ms var(--ease-out); }
 .card.is-lit { opacity: 1; }
 .card__foot { display: grid; gap: var(--sp-1); padding: var(--box-py-l) 16% var(--box-py-l) var(--box-px-l); background: var(--color-main); color: var(--color-on-dark); transition: background-color 400ms ease; }
 .card.is-lit .card__foot { background: var(--color-main-2); }
@@ -98,8 +98,8 @@
 .card__en { font-family: var(--font-en); font-weight: 700; font-size: var(--fs-min); line-height: 1; letter-spacing: 0.06em; color: var(--color-on-dark-line); }
 .card__t { font-weight: 900; font-size: max(0.93em, var(--fs-min)); line-height: var(--lh-head); }
 .cards-bar { position: relative; height: 3px; margin: var(--sp-h) var(--gutter) 0; background: var(--color-silver); }
-.cards-bar__fill { position: absolute; left: 0; top: 0; bottom: 0; width: calc(var(--prog, 0) * 100%); background: var(--color-main-2); transition: width 900ms var(--ease-out); }
-.cards-bar__truck { position: absolute; bottom: 3px; left: calc(var(--prog, 0) * 100%); width: 6.5em; height: auto; translate: -50% 0; color: var(--color-main-2); transition: left 900ms var(--ease-out); }
+.cards-bar__fill { position: absolute; left: 0; top: 0; bottom: 0; width: calc(var(--prog, 0) * 100%); background: var(--color-main-2); transition: width 600ms var(--ease-out); }
+.cards-bar__truck { position: absolute; bottom: 3px; left: calc(var(--prog, 0) * 100%); width: 6.5em; height: auto; translate: -50% 0; color: var(--color-main-2); transition: left 600ms var(--ease-out); }
 .close { font-size: 1.08em; line-height: var(--lh-head); color: var(--color-main); }
 .close--band { justify-self: start; font-weight: 900; padding: var(--box-py) var(--box-px-l); background: var(--color-main); color: var(--color-on-dark); clip-path: polygon(0 0, 100% 0, calc(100% - 0.8em) 100%, 0 100%); }
 

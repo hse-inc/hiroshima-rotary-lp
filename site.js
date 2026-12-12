@@ -79,8 +79,8 @@
       cards.style.setProperty('--shift', String(scroll ? Math.min(items[i].offsetLeft - items[0].offsetLeft, max) : 0));
     };
     const tick = () => { if (Date.now() > hold) show((idx + 1) % items.length, true); };
-    const start = () => { stop(); show(0, true); timer = setInterval(tick, 1800); };
-    const stop = () => { clearInterval(timer); timer = 0; };
+    const start = () => { stop(); show(0, true); timer = setTimeout(() => { tick(); timer = setInterval(tick, 1400); }, 500); }; /* 最初の送りは 0.5 秒で（12/12「動き出し遅い」） */
+    const stop = () => { clearTimeout(timer); clearInterval(timer); timer = 0; };
     ['pointerdown', 'wheel', 'touchstart'].forEach((ev) => cards.addEventListener(ev, () => { hold = Date.now() + 6000; }, { passive: true }));
     show(0, false);
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
