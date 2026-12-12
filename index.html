@@ -22,10 +22,10 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&family=Shippori+Mincho:wght@700&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="tokens.css?v=20261212190526">
-  <link rel="stylesheet" href="base.css?v=20261212190526">
-  <link rel="stylesheet" href="style.css?v=20261212190526">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&family=Shippori+Mincho:wght@800&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="tokens.css?v=20261212210340">
+  <link rel="stylesheet" href="base.css?v=20261212210340">
+  <link rel="stylesheet" href="style.css?v=20261212210340">
 </head>
 <body>
   <svg width="0" height="0" class="defs" aria-hidden="true">
@@ -37,14 +37,14 @@
         <aside class="rail rail--left" aria-hidden="true">
             <div class="rail-deco" aria-hidden="true">
         <div class="rail-map"></div>
-        <div class="rail-ph" style="--x:8%; --y:7%; --w:40%"></div>
-        <div class="rail-ph" style="--x:54%; --y:14%; --w:34%"></div>
-        <div class="rail-ph" style="--x:12%; --y:64%; --w:36%"></div>
+        <div class="rail-ph" style="--x:8%; --y:7%; --w:40%; --img:url(assets/photo/truck-side.jpg)"></div>
+        <div class="rail-ph" style="--x:54%; --y:14%; --w:34%; --img:url(assets/photo/forklift.jpg)"></div>
+        <div class="rail-ph" style="--x:12%; --y:64%; --w:36%; --img:url(assets/photo/truck-front-r.jpg)"></div>
         <div class="rail-dots" style="--x:62%; --y:62%; --w:24%"></div>
         <div class="rail-flow" style="--y:84%" data-text="HIROSHIMA ROTARY"></div>
       </div>
             <div class="rail-logo">
-        <p class="rail-logo__name"><span class="nb">広島ロータリー輸送</span><wbr><span class="nb">株式会社</span></p>
+        <img class="rail-logo__img" src="assets/logo-h.png" alt="" width="1209" height="229">
         <p class="rail-logo__en">RECRUITING SITE</p>
         <p class="rail-logo__jobs">大型ドライバー</p>
       </div>
@@ -52,7 +52,7 @@
 
     <div class="column" data-tone="light" data-page="top">
             <header class="site-header">
-        <a class="logo logo--name" href="#top"><span class="hd-name"><span class="nb">広島ロータリー輸送</span><wbr><span class="nb">株式会社</span></span></a>
+        <a class="logo logo--name" href="#top"><img class="hd-logo" src="assets/logo-h.png" alt="広島ロータリー輸送株式会社" width="1209" height="229"></a>
         <nav class="header-nav" aria-label="メインナビゲーション">
           <a class="hb hb--req" href="#requirements">募集要項</a>
           <a class="hb hb--entry" href="#entry">エントリー</a>
@@ -63,7 +63,7 @@
 
                 <section class="page page--hero" id="top" data-tone="light" data-label="TOP" data-next="はじめに">
           <h1 class="vh">広島ロータリー輸送株式会社 大型ドライバー 採用サイト</h1>
-          <video class="hero__video" src="assets/hero.mp4?v=20261212190526" poster="assets/hero-poster.jpg?v=20261212190526" autoplay muted loop playsinline></video>
+          <video class="hero__video" src="assets/hero.mp4?v=20261212210340" poster="assets/hero-poster.jpg?v=20261212210340" autoplay muted loop playsinline></video>
           <p class="hero__swipe" aria-hidden="true"><span>SWIPE UP</span></p>
         </section>
 
@@ -72,12 +72,10 @@
           <div class="deco deco--glow pf-blob-breathe" aria-hidden="true"></div>
           <div class="deco deco--planes" aria-hidden="true"></div>
           <div class="deco deco--slash" aria-hidden="true"></div>
+          <div class="deco deco--grid" aria-hidden="true"></div>
           <div class="page__inner">
             <div class="fv-win rv" data-bleed aria-hidden="true">
-              <div class="fv-win__ph ph"></div>
-              <div class="fv-win__road">
-                <svg class="fv-truck" viewBox="0 0 320 120" aria-hidden="true"><use href="#truck"/></svg>
-              </div>
+              <div class="fv-win__ph ph" style="--img:url(assets/photo/truck-side-l2.jpg)"></div>
             </div>
             <p class="page__label en-big rv" aria-hidden="true"><span class="ln">Carry Parts,</span><span class="ln">Build Cars.</span></p>
             <div class="head">
@@ -92,10 +90,12 @@
           </div>
         </section>
 
-        <section class="page pg-q" id="p2" data-tone="dark" data-label="QUESTION">
+        <section class="page pg-q pg-center" id="p2" data-tone="dark" data-label="QUESTION">
           <div class="deco deco--map deco--map-2" aria-hidden="true"></div>
           <div class="deco deco--letter" data-text="R" aria-hidden="true"></div>
           <div class="deco deco--glow deco--glow-2 pf-blob-breathe" aria-hidden="true"></div>
+          <div class="deco deco--grid" aria-hidden="true"></div>
+          <div class="deco deco--dash" aria-hidden="true"></div>
           <div class="page__inner">
             <div class="head">
               <p class="page__label lbl rv" aria-hidden="true">Question</p>
@@ -105,7 +105,8 @@
               <p class="body"><span class="ln rv">もちろん、<wbr>それも<wbr>大切な役割です。</span><span class="ln rv">でも、<wbr>当社の<wbr>ドライバーには、<wbr>もうひとつ<wbr>大切な役割があります。</span></p>
               <p class="body"><span class="ln rv">運んでいるのは、<wbr>クルマづくりに<wbr><span class="nb">欠かせない部品。</span></span><span class="ln rv">つまり、<wbr>荷物を<wbr>届けるだけでなく、<wbr>クルマの<wbr>完成を<wbr>支えているんです。</span></p>
             </div>
-            <figure class="q-fig rv" aria-hidden="true">
+            <figure class="q-fig rv" data-bleed aria-hidden="true">
+              <div class="q-road"></div>
               <svg class="q-truck" viewBox="0 0 320 120">
                 <g class="q-truck__body">
                   <path class="pf-line-draw" pathLength="1" d="M12 22 H208 V90 H12 Z"/>
@@ -124,19 +125,22 @@
                 </g>
               </svg>
             </figure>
-            <p class="qt qh rv" data-brk>「ドライバーなのに<wbr>クルマづくり？」</p>
+            <p class="bubble rv" data-brk>ドライバーなのに<wbr>クルマづくり？</p>
             <p class="body"><span class="ln rv">その<wbr>仕事の<wbr>面白さを、<wbr>次の<wbr>ページで<wbr>紹介します。</span></p>
+            <div class="next-cue rv" aria-hidden="true"><span class="next-cue__en">NEXT ROUTE</span><span class="next-cue__ar"><svg viewBox="0 0 24 24"><use href="#ar"/></svg><svg viewBox="0 0 24 24"><use href="#ar"/></svg><svg viewBox="0 0 24 24"><use href="#ar"/></svg></span></div>
           </div>
         </section>
 
         <section class="page pg-work" id="p3" data-tone="light" data-label="OUR WORK">
           <div class="deco deco--cut" aria-hidden="true"></div>
+          <div class="deco deco--grid deco--grid-light" aria-hidden="true"></div>
+          <div class="deco deco--dash deco--dash-r" aria-hidden="true"></div>
           <div class="deco deco--flow" data-text="ROUTE DRIVER — PARTS TO CARS — " aria-hidden="true"></div>
           <div class="page__inner">
             <div class="head head--logo">
               <p class="page__label lbl rv" aria-hidden="true">Our Work</p>
-              <h2 class="hd rv" data-brk>広島ロータリーの<wbr>大型ドライバー</h2>
-              <div class="logo-ph rv" aria-hidden="true"></div>
+              <h2 class="hd rv" data-brk>広島ロータリーの<wbr><span class="hd__em">大型ドライバー</span></h2>
+              <img class="p3-logo rv" src="assets/logo-mark.png" alt="" aria-hidden="true" width="568" height="570">
             </div>
             <div class="txt">
               <p class="body"><span class="ln rv">大型トラックを<wbr>運転して、</span><span class="ln rv">自動車部品を<wbr>製造メーカーから<wbr>マツダの<wbr>工場へ<wbr>輸送するお仕事。</span></p>
@@ -144,15 +148,15 @@
             </div>
             <div class="cards-wrap rv">
               <ol class="cards pf-film-in" data-bleed>
-                <li class="card"><span class="card__ph ph" aria-hidden="true"></span><span class="card__foot"><span class="page__label card__no" aria-hidden="true">01</span><span class="page__label card__en" aria-hidden="true">ARRIVAL</span><span class="card__t"><span class="vh">・</span>工場に<wbr>到着</span></span></li>
-                <li class="card"><span class="card__ph ph" aria-hidden="true"></span><span class="card__foot"><span class="page__label card__no" aria-hidden="true">02</span><span class="page__label card__en" aria-hidden="true">UNLOADING</span><span class="card__t"><span class="vh">・</span>フォークリフトを<wbr>使って<wbr>部品を<wbr>荷下ろし</span></span></li>
-                <li class="card"><span class="card__ph ph" aria-hidden="true"></span><span class="card__foot"><span class="page__label card__no" aria-hidden="true">03</span><span class="page__label card__en" aria-hidden="true">RETURN</span><span class="card__t"><span class="vh">・</span>帰りには<wbr>空になった<wbr>専用容器を<wbr>積み込む</span></span></li>
-                <li class="card"><span class="card__ph ph" aria-hidden="true"></span><span class="card__foot"><span class="page__label card__no" aria-hidden="true">04</span><span class="page__label card__en" aria-hidden="true">NEXT ROUTE</span><span class="card__t"><span class="vh">・</span>そして、<wbr>次の<wbr>輸送先へ</span></span></li>
+                <li class="card" data-card><span class="card__ph ph" style="--img:url(assets/photo/truck-front.jpg)" aria-hidden="true"></span><span class="card__foot"><span class="page__label card__no" aria-hidden="true">01</span><span class="page__label card__en" aria-hidden="true">ARRIVAL</span><span class="card__t"><span class="vh">・</span>工場に<wbr>到着</span></span></li>
+                <li class="card" data-card><span class="card__ph ph" style="--img:url(assets/photo/forklift.jpg)" aria-hidden="true"></span><span class="card__foot"><span class="page__label card__no" aria-hidden="true">02</span><span class="page__label card__en" aria-hidden="true">UNLOADING</span><span class="card__t"><span class="vh">・</span>フォークリフトを<wbr>使って<wbr>部品を<wbr>荷下ろし</span></span></li>
+                <li class="card" data-card><span class="card__ph ph" style="--img:url(assets/photo/truck-side.jpg)" aria-hidden="true"></span><span class="card__foot"><span class="page__label card__no" aria-hidden="true">03</span><span class="page__label card__en" aria-hidden="true">RETURN</span><span class="card__t"><span class="vh">・</span>帰りには<wbr>空になった<wbr>専用容器を<wbr>積み込む</span></span></li>
+                <li class="card" data-card><span class="card__ph ph" style="--img:url(assets/photo/truck-side-l3.jpg)" aria-hidden="true"></span><span class="card__foot"><span class="page__label card__no" aria-hidden="true">04</span><span class="page__label card__en" aria-hidden="true">NEXT ROUTE</span><span class="card__t"><span class="vh">・</span>そして、<wbr>次の<wbr>輸送先へ</span></span></li>
               </ol>
               <div class="cards-bar" aria-hidden="true"><span class="cards-bar__fill"></span><svg class="cards-bar__truck" viewBox="0 0 320 120"><use href="#truck"/></svg></div>
             </div>
             <div class="txt">
-              <p class="close qh rv" data-brk>「自分が運んだ部品が、<wbr>工場でクルマの一部になっていく」</p>
+              <p class="close close--band qh rv" data-brk>「自分が運んだ部品が、<wbr>工場でクルマの一部になっていく」</p>
               <p class="body"><span class="ln rv">大型トラックの<wbr>運転だけでは<wbr>終わらない、<wbr>モノづくりを<wbr>支える<wbr>ドライバーです。</span></p>
             </div>
           </div>
@@ -160,6 +164,8 @@
 
         <section class="page pg-str" id="p4" data-tone="dark" data-label="STRENGTH 01">
           <div class="deco deco--map" aria-hidden="true"></div>
+          <div class="deco deco--grid" aria-hidden="true"></div>
+          <div class="deco deco--dash" aria-hidden="true"></div>
           <div class="deco deco--num" data-text="1" aria-hidden="true"></div>
           <div class="deco deco--glow pf-blob-breathe" aria-hidden="true"></div>
           <div class="page__inner">
@@ -167,12 +173,12 @@
               <p class="page__label lbl rv" aria-hidden="true">Strength.01</p>
               <h2 class="hd hd--serif rv" data-brk><span class="hd__no">強み１　</span><span class="ln" data-brk>帰れる。休める。<wbr>その先の働きやすさまで完備！</span></h2>
             </div>
-            <div class="ring rv" data-bleed aria-hidden="true"><div class="ring__in"><span class="ring__ph ph"></span><span class="ring__ph ph"></span><span class="ring__ph ph"></span><span class="ring__ph ph"></span><span class="ring__ph ph"></span><span class="ring__ph ph"></span><span class="ring__ph ph"></span><span class="ring__ph ph"></span></div></div>
+            <div class="ring rv" data-bleed aria-hidden="true"><div class="ring__in"><span class="ring__ph ph" style="--img:url(assets/photo/truck-side.jpg)"></span><span class="ring__ph ph" style="--img:url(assets/photo/truck-front-r.jpg)"></span><span class="ring__ph ph" style="--img:url(assets/photo/forklift.jpg)"></span><span class="ring__ph ph" style="--img:url(assets/photo/truck-side-l.jpg)"></span><span class="ring__ph ph" style="--img:url(assets/photo/truck-close.jpg)"></span><span class="ring__ph ph" style="--img:url(assets/photo/training-1.jpg)"></span><span class="ring__ph ph" style="--img:url(assets/photo/truck-front.jpg)"></span><span class="ring__ph ph" style="--img:url(assets/photo/truck-side-l3.jpg)"></span></div></div>
             <ul class="tiles pf-stagger">
               <li class="tile" style="--c:0"><span class="vh">・</span>決まった<wbr>ルートを<wbr>走る定期便が<wbr>中心</li>
               <li class="tile" style="--c:1"><span class="vh">・</span>長距離運転や<wbr>泊まり<wbr>込みはなし</li>
-              <li class="tile tile--num" style="--c:2"><span class="vh">・</span>完全週休<span class="tile__big">2</span>日制</li>
-              <li class="tile tile--num" style="--c:3"><span class="vh">・</span><span class="tile__big">3</span>日前までの<wbr>申請で<wbr>取得できる<wbr>計画有給制度もあり</li>
+              <li class="tile tile--wide tile--num" style="--c:2"><span class="vh">・</span>完全週休<span class="tile__big">2</span>日制</li>
+              <li class="tile tile--wide tile--split" style="--c:3"><span class="vh">・</span><span class="tile__k"><span class="tile__big">3</span><span class="tile__kt">日前までの<wbr>申請で<wbr>取得できる</span></span><span class="tile__v">計画有給制度もあり</span></li>
               <li class="tile tile--wide" style="--c:4"><span class="vh">・</span>今後は<wbr>カフェテリア制度の<wbr>導入も<wbr>予定</li>
             </ul>
             <p class="body"><span class="ln rv">仕事も、<wbr>休みも、<wbr><span class="nb">福利厚生も。</span></span><span class="ln rv">長く安心して<wbr>働ける<wbr>環境づくりを<wbr>進めています。</span></p>
@@ -182,6 +188,10 @@
         <section class="page pg-str pg-light" id="p5" data-tone="light" data-label="STRENGTH 02">
           <div class="deco deco--tri" aria-hidden="true"></div>
           <div class="deco deco--wheel" aria-hidden="true"></div>
+          <div class="deco deco--grid deco--grid-light" aria-hidden="true"></div>
+          <div class="deco deco--photo" style="--img:url(assets/photo/truck-close.jpg)" aria-hidden="true"></div>
+          <div class="deco deco--en" data-text="CO-DRIVER" aria-hidden="true"></div>
+          <div class="deco deco--dash deco--dash-r" aria-hidden="true"></div>
           <div class="page__inner">
             <div class="head">
               <p class="page__label lbl rv" aria-hidden="true">Strength.02</p>
@@ -204,6 +214,7 @@
 
         <section class="page pg-str" id="p6" data-tone="dark" data-label="STRENGTH 03">
           <div class="deco deco--map deco--map-2" aria-hidden="true"></div>
+          <div class="deco deco--grid" aria-hidden="true"></div>
           <div class="deco deco--flow deco--flow-dark" data-text="SAFETY FIRST — SAFE DRIVING — " aria-hidden="true"></div>
           <div class="page__inner">
             <div class="head">
@@ -219,29 +230,31 @@
               </ul>
             </div>
             <p class="body"><span class="ln rv">運転技術だけでなく、<wbr>安全への<wbr>意識もしっかり<wbr>身につけられる<wbr>環境を<wbr>整えています。</span></p>
-            <div class="photos3 rv" aria-hidden="true"><span class="photos3__ph ph"></span><span class="photos3__ph ph"></span><span class="photos3__ph ph"></span></div>
+            <div class="photos3 rv" aria-hidden="true"><span class="photos3__ph ph" style="--img:url(assets/photo/forklift.jpg)"></span><span class="photos3__ph ph" style="--img:url(assets/photo/training-1.jpg)"></span><span class="photos3__ph ph" style="--img:url(assets/photo/training-2.jpg)"></span></div>
           </div>
         </section>
 
         <section class="page pg-str pg-blue" id="p7" data-tone="dark" data-label="STRENGTH 04">
           <div class="deco deco--glow deco--glow-2 pf-blob-breathe" aria-hidden="true"></div>
+          <div class="deco deco--grid" aria-hidden="true"></div>
+          <div class="deco deco--en" data-text="CERTIFIED" aria-hidden="true"></div>
           <div class="page__inner">
             <div class="head">
               <p class="page__label lbl rv" aria-hidden="true">Strength.04</p>
               <h2 class="hd hd--serif rv" data-brk><span class="hd__no">強み４　</span><span class="ln" data-brk>安全への姿勢は、<wbr>認証にも表れています。</span></h2>
             </div>
             <ol class="years">
-              <li class="year rv"><span class="vh">・</span><span class="year__y"><span class="year__n">2008</span>年：</span><span class="year__t">トラック協会が<wbr>認定する<wbr>「安全性優良事業所<wbr><span class="sm">（Gマーク）</span>」を<wbr>取得</span></li>
-              <li class="year rv"><span class="vh">・</span><span class="year__y"><span class="year__n">2012</span>年：</span><span class="year__t"><span class="nb">「グリーン経営認証」</span><wbr>を<wbr>取得し、<wbr><span class="nb">10年以上継続中。</span></span></li>
-              <li class="year rv"><span class="vh">・</span><span class="year__y"><span class="year__n">2023</span>年：</span><span class="year__t">災害時の<wbr>事業継続に<wbr>向けた<wbr><span class="nb">「事業継続力強化計画」</span><wbr>の<wbr>認定も<wbr>取得</span></li>
+              <li class="year rv"><span class="vh">・</span><img class="year__badge" src="assets/photo/cert-g.jpg" alt="" aria-hidden="true" width="85" height="85"><span class="year__y"><span class="year__n">2008</span>年：</span><span class="year__t">トラック協会が<wbr>認定する<wbr>「安全性優良事業所<wbr><span class="sm">（Gマーク）</span>」を<wbr>取得</span></li>
+              <li class="year rv"><span class="vh">・</span><img class="year__badge" src="assets/photo/cert-green.jpg" alt="" aria-hidden="true" width="85" height="85"><span class="year__y"><span class="year__n">2012</span>年：</span><span class="year__t"><span class="nb">「グリーン経営認証」</span><wbr>を<wbr>取得し、<wbr><span class="nb">10年以上継続中。</span></span></li>
+              <li class="year rv"><span class="vh">・</span><img class="year__badge" src="assets/photo/cert-bcp.jpg" alt="" aria-hidden="true" width="85" height="85"><span class="year__y"><span class="year__n">2023</span>年：</span><span class="year__t">災害時の<wbr>事業継続に<wbr>向けた<wbr><span class="nb">「事業継続力強化計画」</span><wbr>の<wbr>認定も<wbr>取得</span></li>
             </ol>
-            <div class="strip rv" aria-hidden="true"><span class="strip__ph ph"></span><span class="strip__ph ph"></span><span class="strip__ph ph"></span><span class="strip__ph ph"></span><span class="strip__ph ph"></span></div>
+            <div class="strip rv" aria-hidden="true"><span class="strip__ph ph strip__ph--doc" style="--img:url(assets/photo/cert-g-doc.jpg)"></span><span class="strip__ph ph" style="--img:url(assets/photo/truck-side-l.jpg)"></span><span class="strip__ph ph strip__ph--doc" style="--img:url(assets/photo/cert-green-doc.jpg)"></span><span class="strip__ph ph" style="--img:url(assets/photo/truck-side.jpg)"></span><span class="strip__ph ph" style="--img:url(assets/photo/training-2.jpg)"></span></div>
             <p class="body"><span class="ln rv">日々の<wbr>輸送だけでなく、<wbr>会社としての<wbr>責任と<wbr>信頼を<wbr>大切にしています。</span></p>
           </div>
         </section>
 
         <section class="page pg-join" id="p8" data-tone="dark" data-label="JOIN US">
-          <div class="join-bg ph" aria-hidden="true"></div>
+          <div class="join-bg ph" style="--img:url(assets/photo/truck-side-l.jpg)" aria-hidden="true"></div>
           <div class="deco deco--pane" aria-hidden="true"></div>
           <div class="deco deco--join" data-text="JOIN OUR ROUTE" aria-hidden="true"></div>
           <div class="page__inner">
@@ -257,8 +270,11 @@
 
         <section class="page pg-co" id="company" data-tone="dark" data-label="COMPANY">
           <div class="deco deco--slash" aria-hidden="true"></div>
+          <div class="deco deco--grid" aria-hidden="true"></div>
+          <div class="deco deco--en" data-text="SINCE 1982" aria-hidden="true"></div>
           <div class="page__inner">
             <div class="head">
+              <img class="co-logo rv" src="assets/logo-mark.png" alt="" aria-hidden="true" width="568" height="570">
               <p class="page__label lbl rv" aria-hidden="true">Company Profile</p>
               <h2 class="page__label hd rv" aria-hidden="true">会社概要</h2>
             </div>
@@ -276,6 +292,8 @@
         </section>
 
                 <section class="page page--long pg-req" id="requirements" data-tone="light" data-label="REQUIREMENTS">
+          <div class="deco deco--grid" aria-hidden="true"></div>
+          <div class="deco deco--en" data-text="RECRUIT" aria-hidden="true"></div>
           <div class="page__inner">
             <div class="head">
               <p class="page__label lbl" aria-hidden="true">Requirements</p>
@@ -317,6 +335,8 @@
         </section>
 
                 <section class="page page--long pg-req" id="entry" data-tone="light" data-label="ENTRY">
+          <div class="deco deco--grid" aria-hidden="true"></div>
+          <div class="deco deco--en" data-text="ENTRY" aria-hidden="true"></div>
           <div class="page__inner">
             <div class="head">
               <p class="page__label lbl" aria-hidden="true">Entry</p>
@@ -364,7 +384,7 @@
 
         <aside class="rail rail--right">
             <div class="rail-deco" aria-hidden="true">
-        <img class="rail-mark" src="assets/wheel.svg" alt="" style="--x:12%; --y:4%; --w:62%" loading="lazy" decoding="async">
+        <img class="rail-mark" src="assets/logo-mark.png" alt="" style="--x:12%; --y:4%; --w:62%" loading="lazy" decoding="async">
         <div class="rail-dots" style="--x:66%; --y:7%; --w:26%"></div>
         <div class="rail-stripes" style="--x:-10%; --y:82%; --w:72%; --rot:-12deg"></div>
         <div class="rail-sparks"></div>
@@ -379,7 +399,7 @@
     </aside>
   </div>
 
-  <script src="swipe.js?v=20261212190526"></script>
-  <script src="site.js?v=20261212190526"></script>
+  <script src="swipe.js?v=20261212210340"></script>
+  <script src="site.js?v=20261212210340"></script>
 </body>
 </html>

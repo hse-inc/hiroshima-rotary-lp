@@ -63,17 +63,29 @@
   if (first) sync(first);
 })();
 
-/* 3. p3 のカード（横スクロール）：進み具合の線とトラックを、横の位置に合わせて動かす（遊び） */
+/* 3. p3 のカード：トラックが進むのに合わせて 01→04 が順に光る（自動でループ。p3 にいる間だけ。触ったら 6 秒止まる）（12/12 りょうさんの指示） */
 (() => {
   document.querySelectorAll('.cards').forEach((cards) => {
-    const bar = cards.parentElement.querySelector('.cards-bar');
-    if (!bar) return;
-    const upd = () => {
-      const max = cards.scrollWidth - cards.clientWidth;
-      bar.style.setProperty('--prog', String(max > 0 ? Math.min(1, Math.max(0, cards.scrollLeft / max)) : 0));
+    const wrap = cards.parentElement, bar = wrap.querySelector('.cards-bar');
+    const items = [...cards.querySelectorAll('[data-card]')];
+    const page = cards.closest('.page');
+    if (!bar || !items.length || !page) return;
+    let idx = 0, timer = 0, hold = 0;
+    const show = (i, scroll) => {
+      idx = i;
+      items.forEach((el, k) => el.classList.toggle('is-lit', k === i));
+      bar.style.setProperty('--prog', String(items.length > 1 ? i / (items.length - 1) : 0));
+      const max = Math.max(0, cards.scrollWidth - cards.clientWidth - cards.scrollLeft);
+      cards.style.setProperty('--shift', String(scroll ? Math.min(items[i].offsetLeft - items[0].offsetLeft, max) : 0));
     };
-    cards.addEventListener('scroll', upd, { passive: true });
-    upd();
+    const tick = () => { if (Date.now() > hold) show((idx + 1) % items.length, true); };
+    const start = () => { stop(); show(0, true); timer = setInterval(tick, 1800); };
+    const stop = () => { clearInterval(timer); timer = 0; };
+    ['pointerdown', 'wheel', 'touchstart'].forEach((ev) => cards.addEventListener(ev, () => { hold = Date.now() + 6000; }, { passive: true }));
+    show(0, false);
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    document.addEventListener('pagechange', (e) => (e.detail.page === page ? start() : stop()));
+    if (page.classList.contains('is-active')) start();
   });
 })();
 

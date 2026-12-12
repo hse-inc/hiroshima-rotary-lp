@@ -17,6 +17,9 @@
   --color-on-dark: #ffffff;      
   --color-on-dark-line: rgb(255 255 255 / 0.6);
   --color-error: #c8312b;        
+  --color-grid-dark: rgb(255 255 255 / 0.07);   
+  --color-grid-light: rgb(26 35 80 / 0.08);     
+  --color-veil: rgb(15 21 54 / 0.62);           
   --color-shadow: rgb(13 26 51 / 0.18);
 
   
@@ -35,7 +38,7 @@
   --fs-base: clamp(var(--fs-min), min(2.26dvh, 3.85vw), 15px);
   --fs-ui: max(var(--fs-min), 13px);   
   --fs-input: 16px;                     
-  --fw-body: 500;                
+  --fw-body: 700;                
   --ls-body: 0.02em;
   --lh-body: 1.9;
   --lh-head: 1.55;
