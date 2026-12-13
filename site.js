@@ -63,29 +63,29 @@
   if (first) sync(first);
 })();
 
-/* 3. p3 のカード：トラックが進むのに合わせて 01→04 が順に光る（自動でループ。p3 にいる間だけ。触ったら 6 秒止まる）（12/12 りょうさんの指示） */
+/* 3. p3 のカード：自動では動かさず、指のスワイプ・トラックパッドの横の操作で動かす（v2 ②。寺嶋さん 12/13）。
+ *    横の動きはブラウザの横スクロール（.cards の overflow-x と scroll-snap）。下のバーとトラックは横の位置に合わせて進み、いちばん近いカードが光る
+ *    p3 に入るとき・離れるときに 01 の位置へ戻す（最初は必ず 01 が見えている）。縦のページ送りには触らない（scroll は読むだけ） */
 (() => {
   document.querySelectorAll('.cards').forEach((cards) => {
-    const wrap = cards.parentElement, bar = wrap.querySelector('.cards-bar');
+    const bar = cards.parentElement.querySelector('.cards-bar');
     const items = [...cards.querySelectorAll('[data-card]')];
     const page = cards.closest('.page');
     if (!bar || !items.length || !page) return;
-    let idx = 0, timer = 0, hold = 0;
-    const show = (i, scroll) => {
-      idx = i;
-      items.forEach((el, k) => el.classList.toggle('is-lit', k === i));
-      bar.style.setProperty('--prog', String(items.length > 1 ? i / (items.length - 1) : 0));
-      const max = Math.max(0, cards.scrollWidth - cards.clientWidth - cards.scrollLeft);
-      cards.style.setProperty('--shift', String(scroll ? Math.min(items[i].offsetLeft - items[0].offsetLeft, max) : 0));
+    let raf = 0;
+    const update = () => {
+      raf = 0;
+      const max = cards.scrollWidth - cards.clientWidth;
+      const p = max > 0 ? Math.min(1, Math.max(0, cards.scrollLeft / max)) : 0;
+      bar.style.setProperty('--prog', p.toFixed(4));
+      const lit = Math.round(p * (items.length - 1));
+      items.forEach((el, k) => el.classList.toggle('is-lit', k === lit));
     };
-    const tick = () => { if (Date.now() > hold) show((idx + 1) % items.length, true); };
-    const start = () => { stop(); show(0, true); timer = setTimeout(() => { tick(); timer = setInterval(tick, 1400); }, 500); }; /* 最初の送りは 0.5 秒で（12/12「動き出し遅い」） */
-    const stop = () => { clearTimeout(timer); clearInterval(timer); timer = 0; };
-    ['pointerdown', 'wheel', 'touchstart'].forEach((ev) => cards.addEventListener(ev, () => { hold = Date.now() + 6000; }, { passive: true }));
-    show(0, false);
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    document.addEventListener('pagechange', (e) => (e.detail.page === page ? start() : stop()));
-    if (page.classList.contains('is-active')) start();
+    const reset = () => { cards.scrollLeft = 0; update(); };
+    cards.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
+    window.addEventListener('resize', update);
+    document.addEventListener('pagechange', reset);
+    reset();
   });
 })();
 
