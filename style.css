@@ -108,7 +108,8 @@
 .ring { flex-shrink: 0; height: 23dvh; perspective: 800px; rotate: -10deg; }
 .ring__in { position: relative; height: 100%; transform-style: preserve-3d; transform: rotateX(-18deg); }
 .ring.is-spin .ring__in { animation: ring 26s linear infinite; }
-.ring__ph { position: absolute; left: 50%; top: 50%; width: 9dvh; height: 10dvh; margin: -5dvh 0 0 -4.5dvh; border: 2px solid var(--color-on-dark); transform: rotateY(calc(var(--i, 0) * 45deg)) translateZ(11dvh); }
+.ring__ph { position: absolute; left: 50%; top: 50%; width: 11.5dvh; height: 12.8dvh; margin: -6.4dvh 0 0 -5.75dvh; border: 2px solid var(--color-on-dark); transform: rotateY(calc(var(--i, 0) * 45deg)) translateZ(14dvh); }   
+@media (max-height: 620px) { .ring { height: 18dvh; } .ring__ph { width: 9dvh; height: 10dvh; margin: -5dvh 0 0 -4.5dvh; transform: rotateY(calc(var(--i, 0) * 45deg)) translateZ(11dvh); } }   
 .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-1); }
 .tile { display: flex; align-items: center; justify-content: center; gap: var(--sp-1); text-align: center; padding: var(--box-py) var(--box-px); background: var(--color-navy-l); border-left: 3px solid var(--color-accent); font-weight: 700; font-size: max(0.9em, var(--fs-min)); line-height: var(--lh-head); }
 .tile--wide { grid-column: 1 / -1; }
@@ -148,7 +149,7 @@
 .pair__c { display: grid; gap: var(--sp-1); padding: var(--box-py-l) var(--box-px); background: var(--color-navy-l); border-top: 3px solid var(--color-accent); font-weight: 900; line-height: var(--lh-head); }
 .pair__en { font-family: var(--font-en); font-size: var(--fs-min); line-height: 1; letter-spacing: 0.08em; color: var(--color-on-dark-line); }
 
-.photos3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-p); flex-shrink: 0; padding: 0 var(--sp-1) var(--sp-1) 0; }
+.photos3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-1); flex-shrink: 0; margin-inline: calc(var(--gutter) * -1); padding: 0 var(--sp-1) var(--sp-1) 0; }   
 .photos3__ph { aspect-ratio: 4 / 3; border: 3px solid var(--color-on-dark); box-shadow: 5px 5px 0 var(--color-accent); }
 .photos3.is-on .photos3__ph { animation: ph-drop 700ms var(--ease-out) backwards; }
 .photos3.is-on .photos3__ph:nth-child(2) { animation-delay: 150ms; }
@@ -162,8 +163,8 @@
 .year__n { font-family: var(--font-en); font-size: 2.7em; line-height: 1; letter-spacing: -0.03em; }
 .year.is-on .year__n { animation: ghost 900ms var(--ease-out) both; }
 .year__t { font-size: max(0.92em, var(--fs-min)); line-height: var(--lh-head); }
-.strip { display: flex; gap: var(--sp-1); flex-shrink: 0; height: 10dvh; margin-inline: calc(var(--gutter) * -1); overflow: hidden; }
-.strip__ph { flex: 0 0 30%; height: 100%; clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%); animation: strip 16s ease-in-out infinite alternate; }
+.strip { display: flex; gap: var(--sp-1); flex-shrink: 0; height: 14dvh; margin-inline: calc(var(--gutter) * -1); overflow: hidden; }
+.strip__ph { flex: 0 0 42%; height: 100%; clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%); animation: strip 16s ease-in-out infinite alternate; }   
 .strip__ph--doc { background-size: contain, auto; background-color: var(--color-base); }
 
 .join-bg { position: absolute; inset: 0; z-index: 0; opacity: 0.55; animation: zoom 14s ease-in-out infinite alternate; }
@@ -175,7 +176,7 @@
 .join-road::before { content: ""; position: absolute; left: 0; right: 0; bottom: 12%; height: 3px; background: repeating-linear-gradient(90deg, var(--color-on-dark) 0 16px, transparent 16px 30px); transform-origin: 0 50%; }
 .pg-join.is-active .join-road::before { animation: road 1.4s var(--ease-out) 300ms both; }
 
-.truck-illust { --truck-img: url("assets/truck-illust.png?v=20261213221807"); display: block; aspect-ratio: 1200 / 467; background: var(--truck-img) center bottom / contain no-repeat; }
+.truck-illust { --truck-img: url("assets/truck-illust.png?v=20261216005304"); display: block; aspect-ratio: 1200 / 467; background: var(--truck-img) center bottom / contain no-repeat; }
 .join-road__truck { position: absolute; left: 0; bottom: 18%; height: 80%; will-change: translate; animation: drive 9s linear infinite; }
 
 .pg-co { background: linear-gradient(160deg, var(--color-main-2) 0%, var(--color-main) 100%); }
@@ -231,7 +232,7 @@
 @keyframes zoom { from { scale: 1; } to { scale: 1.08; } }
 @keyframes wheel { from { rotate: -12deg; } to { rotate: 12deg; } }
 @keyframes ghost { from { text-shadow: -28px 0 0 var(--color-on-dark-line), -56px 0 0 var(--color-navy-l); translate: 40% 0; } to { text-shadow: 0 0 0 transparent, 0 0 0 transparent; translate: 0 0; } }
-@keyframes strip { to { translate: -170% 0; } }
+@keyframes strip { to { translate: -275% 0; } }   
 @keyframes road { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes ring { from { transform: rotateX(-18deg) rotateY(0deg); } to { transform: rotateX(-18deg) rotateY(-360deg); } }
 @keyframes flow { to { translate: -33.333% 0; } }
