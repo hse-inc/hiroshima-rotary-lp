@@ -68,19 +68,32 @@
  *    p3 に入るとき・離れるときに 01 の位置へ戻す（最初は必ず 01 が見えている）。縦のページ送りには触らない（scroll は読むだけ） */
 (() => {
   document.querySelectorAll('.cards').forEach((cards) => {
-    const bar = cards.parentElement.querySelector('.cards-bar');
+    const wrap = cards.closest('.cards-wrap');
+    const bar = wrap && wrap.querySelector('.cards-bar');
     const items = [...cards.querySelectorAll('[data-card]')];
     const page = cards.closest('.page');
     if (!bar || !items.length || !page) return;
+    const prev = wrap.querySelector('.cards-nav--prev');
+    const next = wrap.querySelector('.cards-nav--next');
+    let lit = 0;
     let raf = 0;
     const update = () => {
       raf = 0;
       const max = cards.scrollWidth - cards.clientWidth;
       const p = max > 0 ? Math.min(1, Math.max(0, cards.scrollLeft / max)) : 0;
       bar.style.setProperty('--prog', p.toFixed(4));
-      const lit = Math.round(p * (items.length - 1));
+      lit = Math.round(p * (items.length - 1));
       items.forEach((el, k) => el.classList.toggle('is-lit', k === lit));
+      if (prev) prev.hidden = lit === 0;
+      if (next) next.hidden = lit === items.length - 1;
     };
+    /* v4 ⑤：矢印ボタンで1枚ずつ動かす */
+    const go = (d) => {
+      const el = items[Math.min(items.length - 1, Math.max(0, lit + d))];
+      cards.scrollTo({ left: el.offsetLeft - items[0].offsetLeft, behavior: 'smooth' });
+    };
+    if (prev) prev.addEventListener('click', () => go(-1));
+    if (next) next.addEventListener('click', () => go(1));
     const reset = () => { cards.scrollLeft = 0; update(); };
     cards.addEventListener('scroll', () => { if (!raf) raf = requestAnimationFrame(update); }, { passive: true });
     window.addEventListener('resize', update);
